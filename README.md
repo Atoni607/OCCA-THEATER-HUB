@@ -30,10 +30,15 @@ We offer performance rights and digital downloads for a variety of audiences. Wh
 - Corporate Leadership Workshops
 
 **To purchase copies or request performance rights, please visit:**
-* [Link to your retail platform/Amazon/etc.]
-* **Contact:** [Your Email Address]
+* https://www.amazon.com/dp/B0FNCXTF3S
+An Hour With The President
 
-## 🚀 Collaboration & Digital Production
+https://www.amazon.com/youth-dilemma-Revolutionary-Drama-ebook/dp/B01N4FFMUM
+B01N4FFMUM
+
+
+https://www.amazon.com/VICTIMS-Revolutionary-Drama-Tony-Ewaleifoh-ebook/dp/B07262THFR
+
 We are actively seeking international sponsorships, educational partners, and digital creators interested in adapting these narratives for modern platforms. If you are interested in collaborating on spoken-word adaptations, AI-assisted media, or leadership curricula, please reach out.
 
 ---
